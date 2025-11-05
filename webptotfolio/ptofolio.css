@@ -1,0 +1,390 @@
+body{
+    margin: 0%;
+    padding: 0%;
+     font-family: "Poopins", sans-serif;
+}
+
+.header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 900px;
+    align-items: center;
+    border-bottom: 1px solid black;
+    position: fixed;
+}
+
+.title p{
+    font-size: 20px;
+    font-weight: bold;
+    margin-right: 0px;
+}
+
+.menu ul{
+    list-style: none;
+}
+
+.menu ul li{
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.menu ul{
+    list-style: none;
+}
+
+.menu ul li{
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.menu ul li a{
+    text-decoration: none;
+    color: black;
+    font-weight: 950;
+}
+
+.menu ul li a:hover{
+    border-bottom: 2px solid red;
+    transition: ease-in 0.5s;
+}
+
+.hero{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 100px;
+    height: 93vh;
+}
+
+.hero-content p{
+    font-size: 60px;
+    font-weight: bold;
+    margin: 0px;
+}
+
+.hero-content p span{
+    color: rgb(185, 25, 25);
+}
+
+.hero-content button{
+    background-color: rgb(185, 25, 25);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 50px;
+    font-size: 18px;
+    margin-top: 50px;
+}
+
+.hero-content button:hover{
+    background-color: white;
+    color: rgb(155, 30, 30);
+    transition: 0.6s;
+}
+
+.hero-image{
+    background-color: rgb(112, 124, 124);
+    padding: 20px;
+    border-radius: 50px 50px 50px 50px;
+    border: none;
+}
+
+.hero-image img{
+    width: 500px;
+    height: 500px;
+    border-radius: 20px;
+}
+
+.social-media{
+    display: flex;
+    flex-direction: row;
+    margin-left: 100px;
+}
+
+.social-media ul{
+    list-style: none;
+}
+
+.social-media ul:hover{
+transform: translateY(-10px);
+    transition: 0.5s;
+}
+
+.social-media ul li{
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.social-media ul li:hover{
+transform: translateY(-10px);
+    transition: 0.5s;
+}
+
+.social-media ul li a{
+    text-decoration: none;
+    color: red;
+    font-size: 24px;
+}
+.social-media ul li a:hover{
+transform: translateY(-10px);
+    transition: 0.5s;
+}
+
+/* Section About */
+
+.About{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 100px;
+    background-color: rgb(185, 25, 25);
+    height: 100vh;
+}
+
+.about-skils{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 50px;
+}
+
+.About-box{
+    width: 250px;
+    height: 250px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgb(0, 0, 0, 0.1);
+}
+
+.About-box img{
+    width: 250px;
+    height: 250px;
+    border-radius: 20px;
+}
+
+.About-box1{
+    width: 250px;
+    height: 250px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgb(0, 0, 0, 0.1);
+}
+
+.About-box1 img{
+    width: 250px;
+    height: 250px;
+    border-radius: 20px;
+}
+
+.About-box2{
+    width: 250px;
+    height: 250px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgb(0, 0, 0, 0.1);
+}
+
+.About-box2 img{
+    width: 250px;
+    height: 250px;
+    border-radius: 20px;
+}
+
+.About-box3{
+    width: 250px;
+    height: 250px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgb(0, 0, 0, 0.1);
+}
+
+.About-box3 img{
+    width: 250px;
+    height: 250px;
+    border-radius: 20px;
+}
+
+.About-box:hover{
+    transform: translateY(-10px);
+    transition: 0.5s;
+}
+
+.About-box1:hover{
+    transform: translateY(-10px);
+    transition: 0.5s;
+}
+
+.About-box2:hover{
+    transform: translateY(-10px);
+    transition: 0.5s;
+}
+
+.About-box3:hover{
+    transform: translateY(-10px);
+    transition: 0.5s;
+}
+
+.about-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: start;
+}
+
+.about-content p{
+    margin: 0;
+    width: 600px;
+}
+
+.about-content-section{
+    color: white;
+    font-size: 70px;
+    font-weight: 1;
+    padding: 15px;
+}
+
+.about-content-title{
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.about-content-desc{
+    color: white;
+    font-size: 18px;
+    font-weight: 300;
+    padding: 10px;
+}
+
+.button{
+    background-color: rgb(18, 32, 219);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 50px;
+    font-size: 12px;
+    margin-top: 30px;
+}
+
+.button:hover{
+    background-color: rgb(33, 46, 163);
+    color: rgb(223, 17, 17);
+    transition: 0.5s;
+}
+
+.Character{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    background-color: rgb(151, 28, 19);
+    height: 100vh;
+}
+
+.Character-content-section{
+color: rgb(0, 0, 0) ;
+    font-size: 40px;
+    font-weight: bold;
+    /* margin-left: 550px;
+    margin-right: 400px;
+    margin-top: -400px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    align-items: center */
+}
+
+.character-box-page{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+
+.character-box11{
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    margin-left: 10px;
+    margin-right: 100px;
+}
+.character-box12{
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+.character-box13{
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    margin-left: 200px;
+    margin-right: 10px;
+}
+
+.floating-button{
+    position: fixed;
+    width: 50px;
+    height: 50px;
+    background-color: rgb(44, 11, 235);
+    border-radius: 20%;
+    bottom: 30px;
+    right: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    color: white;
+    font-size: 24px;
+    display: none;
+}
+
+.sidebar-responsive{
+    width: 250px;
+    height: 250px;
+    
+}
+
+.sidebar-responsive ul li{
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.sidebar-responsive ul{
+    list-style: none;
+}
+
+.sidebar-responsive ul li{
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.sidebar-responsive ul li a{
+    text-decoration: none;
+    color: black;
+    font-weight: 950;
+}
+
+.menu ul li a:hover{
+    border-bottom: 2px solid red;
+    transition: ease-in 0.5s;
+}
+
+.menu-bars{
+    
+}
+
+.title-responsive{
+    
+}
+
+.close-sidebar{
+    
+}

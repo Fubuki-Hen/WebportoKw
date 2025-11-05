@@ -1,0 +1,59 @@
+.header{
+    width: 1350px;
+    height: 100px;
+    background-color: rgba(10, 81, 189, 0.61);
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+.main{
+    width: 1150px;
+    height: 500px;
+    background-color: rgb(88, 53, 53);
+    display: grid;
+    justify-content: center;
+    text-align: center;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.footer{
+    width: 1350px;
+    height: 60px;
+    background-color: rgb(51, 122, 42);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sidebar{
+    width: 200px;
+    height: 500px;
+    background-color: rgb(35, 190, 100);
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+.tengah{
+    display: flex;
+    flex-direction: row;
+}
+
+.kotak{
+    background-color: rgb(170, 29, 29);
+    border: 1px solid black;
+    margin: 10px;
+    padding: 10px;
+    box-shadow: 2px 2px 5px grey;
+    border-radius: 5%;
+}
+
+.kotak:hover{
+    background-color: rgb(2, 2, 2);
+    border: 1px solid rgb(255, 255, 255);
+    margin: 10px;
+    padding: 10px;
+    box-shadow: 2px 2px 5px grey;
+}
